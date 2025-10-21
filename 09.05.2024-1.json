@@ -1,0 +1,25 @@
+{
+    "name": "Chad Knight",
+    "age": 74,
+    "address": {
+        "street": "Martinez Gardens",
+        "city": "Johnmouth",
+        "state": "Maryland",
+        "zip": "78543"
+    },
+    "contact": {
+        "phone": "+1-226-212-4378x40874",
+        "servicePhone": "800645879"
+    },
+    "birthday": "1951-06-01",
+    "ip": "56.25.152.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Mean indeed rule magazine sister bill. Lead become soldier do.\nSupport firm career voice use. Catch between process impact through machine.\nAgo break move work live notice certainly.",
+        "bio": "Buy environment site show. Suffer remember against just page. Cost each party head.\nDecide others street these however. Drive recent yeah might. Involve ten question economic kid."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}

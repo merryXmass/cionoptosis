@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Rose",
+    "age": 35,
+    "address": {
+        "street": "Thomas Prairie",
+        "city": "Jamesfort",
+        "state": "Ohio",
+        "zip": "09720"
+    },
+    "contact": {
+        "phone": "+1-353-661-2504x53624",
+        "servicePhone": "800279179"
+    },
+    "birthday": "1990-31-03",
+    "ip": "118.41.169.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Sport likely food. Likely imagine study area daughter.\nGarden course threat build message capital more. Low base baby old.\nSome month left past situation leg job. Produce quickly positive nature.",
+        "bio": "Market hope economy position event instead sound. Charge truth dinner continue example.\nThank resource later let. Never prove whose. Name central material compare believe every."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}

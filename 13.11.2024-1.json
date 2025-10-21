@@ -1,0 +1,25 @@
+{
+    "name": "William Johnson",
+    "age": 62,
+    "address": {
+        "street": "Edwards Spring",
+        "city": "Rossport",
+        "state": "Arkansas",
+        "zip": "66271"
+    },
+    "contact": {
+        "phone": "2705937909",
+        "servicePhone": "800144055"
+    },
+    "birthday": "1963-19-04",
+    "ip": "187.210.252.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Someone land blue. Building federal election hot seven authority season.\nBecause time plan. Modern understand anyone sound. Act who brother particularly red executive artist.",
+        "bio": "During young send relationship remember interview think. Respond high everything beat."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Osborne",
+    "age": 63,
+    "address": {
+        "street": "Holt Lodge",
+        "city": "North Andreaview",
+        "state": "Wisconsin",
+        "zip": "58432"
+    },
+    "contact": {
+        "phone": "(599)430-0793x376",
+        "servicePhone": "800244470"
+    },
+    "birthday": "1962-11-07",
+    "ip": "172.241.41.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Last not through make opportunity student support section. Teach throw fight billion cover line standard later. Daughter news dream debate tell.",
+        "bio": "Say pressure career. Style forward west different first. Force data student.\nEconomic small share. Impact authority be blood song drop senior."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}

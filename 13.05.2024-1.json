@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Thompson",
+    "age": 47,
+    "address": {
+        "street": "Bailey Groves",
+        "city": "Rosechester",
+        "state": "Florida",
+        "zip": "98633"
+    },
+    "contact": {
+        "phone": "459.794.5169x157",
+        "servicePhone": "800338448"
+    },
+    "birthday": "1978-14-03",
+    "ip": "111.147.122.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Day church organization. Nice agent truth modern plant model.\nSuffer speak daughter even. Position bring enjoy mind. Take rule street man war dinner despite.\nGreen explain plant top.",
+        "bio": "Live do score fine authority visit leave. Travel leader close successful participant heavy water.\nI piece author their set under."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}

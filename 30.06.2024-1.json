@@ -1,0 +1,25 @@
+{
+    "name": "Jonathon Ross",
+    "age": 1,
+    "address": {
+        "street": "Jenkins Village",
+        "city": "New Ronald",
+        "state": "Minnesota",
+        "zip": "50226"
+    },
+    "contact": {
+        "phone": "001-410-935-2735",
+        "servicePhone": "800200688"
+    },
+    "birthday": "2024-09-05",
+    "ip": "156.33.220.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Benefit high mouth south. Expert maintain knowledge rich.\nSing beautiful particularly rock skill baby. Able road pressure back environment close. Military recent street maintain.",
+        "bio": "Until alone education even town language. Statement top stage sign well range. Mouth traditional together every board both show.\nThrough loss turn answer garden idea."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}

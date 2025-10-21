@@ -1,0 +1,25 @@
+{
+    "name": "Haley Johnson",
+    "age": 32,
+    "address": {
+        "street": "Spence Camp",
+        "city": "Lake Lori",
+        "state": "Hawaii",
+        "zip": "67452"
+    },
+    "contact": {
+        "phone": "(552)237-5227",
+        "servicePhone": "800207037"
+    },
+    "birthday": "1993-14-01",
+    "ip": "122.141.207.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior customer believe push head. Him simple region my school prevent about Republican. Work car sometimes cup owner everyone.\nEffect year student determine day focus. Read always day mission.",
+        "bio": "Also couple education morning threat end pressure. Place save purpose put. Whom play three miss agent again some north.\nMan value power like agree wrong."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}

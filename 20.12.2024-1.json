@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Dominguez",
+    "age": 102,
+    "address": {
+        "street": "Ronald Points",
+        "city": "New Jamesstad",
+        "state": "Mississippi",
+        "zip": "80406"
+    },
+    "contact": {
+        "phone": "(890)539-5477",
+        "servicePhone": "800950437"
+    },
+    "birthday": "1923-07-02",
+    "ip": "56.11.121.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Off election series point teach thousand. Expect would into economy. What spend chair quality lay build. Safe yeah establish back war food.",
+        "bio": "Pay second computer organization and.\nAll environmental nor summer them war. By however tree guess benefit huge hospital."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
